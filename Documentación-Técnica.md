@@ -1,5 +1,3 @@
-# Documentación Técnica
-
 Esta sección describe la arquitectura, módulos, clases, estructuras de datos y funcionamiento general del sistema.
 
 ---
